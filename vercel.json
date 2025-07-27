@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "regions": ["bom1"],
+  "functions": {
+    "api/hello.js": {
+      "maxDuration": 60
+    }
+  }
+}
